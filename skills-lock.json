@@ -1,65 +1,72 @@
 {
-  "version": 1,
   "skills": {
     "ai-sdk": {
-      "source": "vercel/ai",
-      "sourceType": "github",
+      "computedHash": "59cd2dc82c5458f2819992fc3d27204ed16edfc9170870c6f8f04c44bac17772",
       "skillPath": "skills/use-ai-sdk/SKILL.md",
-      "computedHash": "d6910e7d8bb527d2823ba58b6225b304ae649c135fc7e43ec2d2152251c218db"
+      "source": "vercel/ai",
+      "sourceType": "github"
     },
     "better-auth-best-practices": {
-      "source": "better-auth/skills",
-      "sourceType": "github",
+      "computedHash": "2773c3687f2cf96d659049ebf2d8c86058a33541b09360712df0dc6b1404c403",
       "skillPath": "better-auth/best-practices/SKILL.md",
-      "computedHash": "0c30be0e118c2b7a0c4c57bd9e63bf110c7e420a79ec6ce7997153f3b1e066ee"
+      "source": "better-auth/skills",
+      "sourceType": "github"
     },
     "biomejs": {
-      "source": "aiko-atami/biomejs-skill",
-      "sourceType": "github",
+      "computedHash": "a9c3bb1542fc98044f772baeb3bcc40a77cfdd94f0236c854df6d6784fb8e44f",
       "skillPath": "skills/biomejs/SKILL.md",
-      "computedHash": "547c94e012fdcb9b23994e46ca788c27ab42620f8c92d041ca86d1ae62f717b1"
+      "source": "aiko-atami/biomejs-skill",
+      "sourceType": "github"
     },
     "browserbase-sdk": {
-      "source": "thatjuan/agent-skills",
-      "sourceType": "github",
+      "computedHash": "b6db36a7aab4069b2ee4a495c8532b1b18258684edcca55499020edb1315854d",
       "skillPath": "skills/deprecated/browserbase-sdk/SKILL.md",
-      "computedHash": "fad15fcfde4c6d4317145d1ea2c94fae005fba0605721abdee5054dd7b81d9ab"
+      "source": "thatjuan/agent-skills",
+      "sourceType": "github"
     },
     "composio": {
-      "source": "ComposioHQ/composio",
-      "sourceType": "github",
+      "computedHash": "0e0e42aec4d7faf1458cb2f396298a2e2d01264cad66f74ac44eb8bec3c783f3",
       "skillPath": "skills/composio/SKILL.md",
-      "computedHash": "60d7d3cf79e25c061030309af40eaa2a9de6df8f6b87977932996a9909232886"
+      "source": "ComposioHQ/composio",
+      "sourceType": "github"
     },
     "daytona": {
-      "source": "daytona/skills",
-      "sourceType": "github",
+      "computedHash": "53f8953e713a38d09aeed7270300661a216b788788b1a78199603106a9f5169f",
       "skillPath": "skills/daytona/SKILL.md",
-      "computedHash": "d8dd2ff2edb38d2db403b9d342449753be6815e4d99f39a043634f997abdeb98"
+      "source": "daytona/skills",
+      "sourceType": "github"
     },
     "next-best-practices": {
-      "source": "vercel-labs/openreview",
-      "sourceType": "github",
+      "computedHash": "",
       "skillPath": ".agents/skills/next-best-practices/SKILL.md",
-      "computedHash": "db85045827ebeb83ac8dbc992b69188755eeb74dcf01cbf5e694d58aa494a106"
+      "source": "vercel-labs/openreview",
+      "sourceType": "github"
     },
     "shadcn": {
-      "source": "shadcn-ui/ui",
-      "sourceType": "github",
+      "computedHash": "4a2992a45f22b87b59627d12802e1c8d3e1dd178b0c3011b584732b8a55ca1c4",
       "skillPath": "skills/shadcn/SKILL.md",
-      "computedHash": "da388f632cd83783c02967446e21941c9ee8291ccb43ba74c23f7d4e9b7c298c"
+      "source": "shadcn-ui/ui",
+      "sourceType": "github"
     },
     "supabase": {
-      "source": "supabase/agent-skills",
-      "sourceType": "github",
+      "computedHash": "2fbff32fd63b7d31585cacf0ed43e5bf8d05dd20d6c0c751d256cb967a00eec1",
       "skillPath": "skills/supabase/SKILL.md",
-      "computedHash": "211141fd078b4b3645803868528d54221bc7755d24d5c8af45a366785c151dba"
+      "source": "supabase/agent-skills",
+      "sourceType": "github"
     },
     "trigger-setup": {
-      "source": "triggerdotdev/skills",
-      "sourceType": "github",
+      "computedHash": "12535dacd83462031f03034b3b99c82b49747fdc0dbb183ce6fa2fc2b9a77dae",
       "skillPath": "trigger-setup/SKILL.md",
-      "computedHash": "d05b406ad44a0190208e6258525fd78c931cbcbb4ead4a5ec6fb82114fae7724"
+      "source": "triggerdotdev/skills",
+      "sourceType": "github"
+    },
+    "unslop-ui": {
+      "commit": "78cf65d311da128c7f0a9ea25f62731056834251",
+      "computedHash": "bca7d731d5dda09a73724c8dd65e4826f14686d28a5a981f61a938fc78ae5b97",
+      "skillPath": "skills/unslop-ui/SKILL.md",
+      "source": "felipebasurto/unslop-ui",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

@@ -24,11 +24,10 @@ export default function CtaSection() {
         </div>
 
         <h2 className="mt-4 text-3xl font-medium tracking-tight sm:text-4xl">
-          Build your autonomous AI workforce today
+          Start with OpenBots
         </h2>
         <p className="mt-3 text-base text-muted-foreground sm:text-lg">
-          100% open-source, self-hostable, and equipped with full desktop sandboxes.
-          Deploy in minutes on your own infrastructure.
+          Open-source, self-hostable, and equipped with desktop sandboxes.
         </p>
 
         <div className="mt-8 flex flex-wrap items-center justify-center gap-3">

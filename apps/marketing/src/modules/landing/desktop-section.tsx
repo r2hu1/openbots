@@ -1,5 +1,4 @@
 import Image from "next/image"
-import { LaptopCode, ShieldCheck, Eye } from "reicon-react"
 
 export default function DesktopSection() {
   return (
@@ -8,72 +7,50 @@ export default function DesktopSection() {
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
           <div className="lg:col-span-5">
             <h2 className="text-3xl font-medium tracking-tight sm:text-4xl">
-              A real computer for every AI coworker
+              A computer for every agent
             </h2>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-              No brittle headless scrapers. OpenBots provisions each agent with
-              its own sandboxed Linux desktop running on Daytona. Watch tools
-              work in real-time over noVNC with automatic wake/sleep lifecycle
-              management.
+              OpenBots provisions each agent with a sandboxed Linux desktop on
+              Daytona. Watch tools run over noVNC.
             </p>
 
-            <div className="mt-8 space-y-4">
-              <div className="flex items-start gap-3">
-                <span className="flex size-8 shrink-0 items-center justify-center rounded-lg border bg-background text-foreground">
-                  <LaptopCode className="size-4" />
-                </span>
-                <div>
-                  <h4 className="text-sm font-medium">
-                    Full Virtual Display & Browser
-                  </h4>
-                  <p className="mt-0.5 text-xs text-muted-foreground">
-                    Agents click, type, scroll, take screenshots, and download
-                    files inside a live graphical desktop.
-                  </p>
-                </div>
+            <div className="mt-8 divide-y border-t border-b">
+              <div className="py-4">
+                <h4 className="text-sm font-medium">
+                  Full virtual display and browser
+                </h4>
+                <p className="mt-1 text-xs text-muted-foreground">
+                  Agents click, type, scroll, take screenshots, and download
+                  files inside a live graphical desktop.
+                </p>
               </div>
 
-              <div className="flex items-start gap-3">
-                <span className="flex size-8 shrink-0 items-center justify-center rounded-lg border bg-background text-foreground">
-                  <ShieldCheck className="size-4" />
-                </span>
-                <div>
-                  <h4 className="text-sm font-medium">
-                    Human-in-the-Loop Takeover (HITL)
-                  </h4>
-                  <p className="mt-0.5 text-xs text-muted-foreground">
-                    Agent hit a 2FA or Captcha challenge? Take direct mouse
-                    control in noVNC, complete it, and click done.
-                  </p>
-                </div>
+              <div className="py-4">
+                <h4 className="text-sm font-medium">
+                  Human-in-the-loop takeover
+                </h4>
+                <p className="mt-1 text-xs text-muted-foreground">
+                  Agent hit a 2FA or Captcha challenge? Take direct mouse
+                  control in noVNC, complete it, and click done.
+                </p>
               </div>
 
-              <div className="flex items-start gap-3">
-                <span className="flex size-8 shrink-0 items-center justify-center rounded-lg border bg-background text-foreground">
-                  <Eye className="size-4" />
-                </span>
-                <div>
-                  <h4 className="text-sm font-medium">
-                    Zero-Leak Isolated Sandboxes
-                  </h4>
-                  <p className="mt-0.5 text-xs text-muted-foreground">
-                    Sandboxes are isolated per agent and auto-pruned upon agent
-                    deletion, preserving zero stale resources.
-                  </p>
-                </div>
+              <div className="py-4">
+                <h4 className="text-sm font-medium">
+                  Isolated per-agent sandboxes
+                </h4>
+                <p className="mt-1 text-xs text-muted-foreground">
+                  Sandboxes are isolated per agent and pruned when the agent is
+                  deleted.
+                </p>
               </div>
             </div>
           </div>
 
           <div className="lg:col-span-7">
             <div className="overflow-hidden rounded-lg border bg-card">
-              <div className="flex items-center gap-2 border-b bg-muted/40 px-4 py-2.5 text-xs text-muted-foreground">
-                <span className="size-2.5 rounded-full bg-red-400/80" />
-                <span className="size-2.5 rounded-full bg-amber-400/80" />
-                <span className="size-2.5 rounded-full bg-green-400/80" />
-                <span className="ml-2 font-mono text-[11px]">
-                  daytona-sandbox // novnc:6080
-                </span>
+              <div className="border-b bg-muted/40 px-4 py-2.5 font-mono text-[11px] text-muted-foreground">
+                daytona-sandbox (novnc:6080)
               </div>
               <div className="overflow-hidden">
                 <Image

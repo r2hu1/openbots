@@ -19,7 +19,7 @@ import {
   useUpdateScheduleMutation,
 } from "../queries"
 import type { ScheduleItem } from "../types"
-import { Calendar2Newicons } from "reicon-react"
+import { Calendar2 as Calendar2Newicons } from "reicon-react"
 import { ScheduleRow } from "./schedule-row"
 import {
   GroupLabel,

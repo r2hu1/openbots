@@ -1,7 +1,7 @@
 "use client"
 
 import * as React from "react"
-import { Calendar2Newicons } from "reicon-react"
+import { Calendar2 as Calendar2Newicons } from "reicon-react"
 
 export function SchedulesEmptyState() {
   return (
